@@ -1,0 +1,30 @@
+{
+    "name": "dc-claude-theme",
+    "displayName": "Claude Theme",
+    "description": "A port from \"Claude Vellum Theme\" from Zed, made by leisure462",
+    "version": "1.0.0",
+    "engines": {
+        "vscode": "^1.125.0"
+    },
+    "categories": [
+        "Themes"
+    ],
+    "contributes": {
+        "themes": [
+            {
+                "label": "Claude Vellum Light",
+                "uiTheme": "vs",
+                "path": "./themes/claude-vellum-theme.json"
+            },
+            {
+                "label": "Claude Onyx Light",
+                "uiTheme": "vs-dark",
+                "path": "./themes/claude-onyx-theme.json"
+            }
+        ]
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/diogocorigo/claude-theme.git"
+    }
+}
